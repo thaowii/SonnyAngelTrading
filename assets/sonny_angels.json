@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Valentine Rabbit",
+    "desc": "worth staying up to get this sonny angel! its so cute and the one i wanted out of the collection.",
+    "limitedEdition": true,
+    "traded": false,
+    "image": "sonny1.png"
+  },
+  {
+    "name": "Tiger",
+    "desc": "Blue tiger. Part of the animal series",
+    "limitedEdition": false,
+    "traded": false,
+    "image": "sonny6.png"
+  },
+  {
+    "name": "Winter",
+    "desc": "Koala from the Sonny Angel mini figure Winter Wonderland Series",
+    "limitedEdition": true,
+    "traded": false,
+    "image": "sonny7.png"
+  },
+  {
+    "name": "Rabbit",
+    "desc": "part of the animal series",
+    "limitedEdition": false,
+    "traded": true,
+    "image": "sonny5.png"
+  },
+  {
+    "name": "Cherry Blossom Bunny",
+    "desc": "super cute",
+    "limitedEdition": true,
+    "traded": false,
+    "image": "sonny2.png"
+  },
+  {
+    "name": "Cow/Te amo",
+    "desc": "Sonny Angel Message of Love Series",
+    "limitedEdition": true,
+    "traded": false,
+    "image": "sonny4.png"
+  },
+  {
+    "name": "Fishy",
+    "desc": "mysterious lil beach guy. its name is fishy for now ..",
+    "limitedEdition": false,
+    "traded": false,
+    "image": "sonny3.png"
+  }
+]

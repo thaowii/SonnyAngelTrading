@@ -1,0 +1,63 @@
+[
+    {
+        "name": "Snapdoodle Toys & Games Seattle",
+        "latitude": 47.696227878713856,
+        "longitude": -122.34363571524224,
+        "url": "https://snapdoodletoys.com/"
+    },
+    {
+        "name": "Snapdoodle Toys & Games Redmond",
+        "latitude": 47.67978084364114,
+        "longitude": -122.11764951362717,
+        "url": "https://snapdoodletoys.com/"
+    },
+    {
+        "name": "Snapdoodle Toys & Games Kenmore",
+        "latitude": 47.761308576302525,
+        "longitude": -122.24257799108612,
+        "url": "https://snapdoodletoys.com/"
+    },
+    {
+        "name": "Peace Love and Happiness Club",
+        "latitude": 47.651718983439274,
+        "longitude": -122.3514349870681,
+        "url": "http://peaceloveandhappiness.club/"
+    },
+    {
+        "name": "Red Balloon",
+        "latitude": 47.651718983439274,
+        "longitude": -122.3514349870681,
+        "url": "https://www.redballoon.com/"
+    },
+    {
+        "name": "Kinokuniya Seattle",
+        "latitude": 47.60113801907179,
+        "longitude": -122.30752536392836,
+        "url": "https://usa.kinokuniya.com/"
+    },
+    {
+        "name": "Miniature Car Dealer",
+        "latitude": 47.60903899733943,
+        "longitude": -122.33841148578274,
+        "url": "https://miniature-dealer.edan.io/"
+    },
+    {
+        "name": "Retrofit Home",
+        "latitude": 47.61405758580202,
+        "longitude": -122.31723668337325,
+        "url": "https://www.retrofithome.com/"
+    },
+    {
+        "name": "Urban Outfitters Seattle U-District",
+        "latitude": 47.66756401239269,
+        "longitude":  -122.3159657230933,
+        "url": "https://www.urbanoutfitters.com/"
+    },
+    {
+        "name": "Urban Outfitters Bellevue",
+        "latitude": 47.61875712190899,
+        "longitude": -122.213655549243,
+        "url": "https://www.urbanoutfitters.com/"
+    }
+]
+
